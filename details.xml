@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<app>
+  <publisher>Influent</publisher>
+  <app>settingspanel</app>
+  <name>Configuración de Influent Danenone</name>
+  <version>v1.0-26.08-22.31</version>
+  <correlationid>e76ef4a7d4dc00e123d0a53f1c63b0bc21e891aa13b0b0d8f1e2e1e9aef5d99c</correlationid>
+  <rate>Todas las edades</rate>
+  <author>JesusQuijada34</author>
+  <platform>Danenone</platform>
+  <description>Panel de configuración nativo para temas, fondos, notch y política de actualizaciones de Danenone.</description>
+  <year>2026</year>
+</app>

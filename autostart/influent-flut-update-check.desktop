@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Influent Fluthin Update Check
+Comment=Comprueba actualizaciones de paquetes Fluthin al iniciar Danenone
+Exec=flut check-updates --quiet
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

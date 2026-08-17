@@ -1,0 +1,10 @@
+{
+  "app": "settingspanel",
+  "publisher": "Influent",
+  "version": "v1.0-26.08-22.31",
+  "author": "JesusQuijada34",
+  "platform": "Danenone",
+  "preferences": "~/.local/state/influent-danenone/visual-preferences.conf",
+  "update_policy": "automatic",
+  "autostart_update_check": true
+}

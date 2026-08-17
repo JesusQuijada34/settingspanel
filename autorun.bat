@@ -1,0 +1,2 @@
+@echo off
+settingspanel.exe %*

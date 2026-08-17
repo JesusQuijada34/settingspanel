@@ -1,0 +1,3 @@
+PyQt6>=6.5,<7
+Pillow>=10,<13
+leviathan-ui @ git+https://github.com/JesusQuijada34/leviathan-ui.git@main
